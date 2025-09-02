@@ -1,0 +1,12 @@
+{
+  "appId": "",
+  "appDisplayName": "AI Documents Summarizer",
+  "description": null,
+  "environmentId": "841521e0-0fcc-ef08-870d-cfb3a8f88d5c",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}

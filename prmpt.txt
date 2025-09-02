@@ -1,0 +1,7 @@
+Analyze the following text and provide a summary in two distinct parts.
+
+Part 1: Key Takeaways
+List the 3-5 most important findings or conclusions as a bulleted list. Each bullet point should be a single, clear sentence.
+
+Part 2: Action Items
+If any are mentioned, identify all explicit action items, next steps, or responsibilities. Present these as a separate bulleted list. If no action items are found, state "No specific action items were identified."
